@@ -1,0 +1,9 @@
+token.txt
+credenciales.txt
+.env
+target/
+node_modules/
+.idea/
+*.iml
+.vscode/
+.DS_Store
