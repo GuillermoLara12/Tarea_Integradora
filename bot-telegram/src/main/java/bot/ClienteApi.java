@@ -13,7 +13,7 @@ import java.util.Base64;
 
 public class ClienteApi {
 
-    public static final String URL_BASE = "http://localhost:8080";
+    public static final String URL_BASE = "https://tareaintegradora-production-ce91fe82.up.railway.app";
 
     private final HttpClient cliente = HttpClient.newBuilder()
             .connectTimeout(Duration.ofSeconds(10))

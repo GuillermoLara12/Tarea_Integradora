@@ -8,11 +8,11 @@ Telegram -> Bot Java (local) -> Servicio principal (Spring + MySQL, nube) -> Ser
 
 | Dato | Valor |
 |---|---|
-| Servicio principal | `https://PON-AQUI-TU-URL.up.railway.app` |
-| Servicio de descuentos | `https://PON-AQUI-TU-URL.up.railway.app` |
-| Bot de Telegram | `@PON_AQUI_TU_BOT` |
+| Servicio principal | `https://tareaintegradora-production-ce91fe82.up.railway.app` |
+| Servicio de descuentos | `https://surprising-forgiveness-production-6479bf16.up.railway.app/` |
+| Bot de Telegram | `@Tienda_Memobot` |
 | Usuario de prueba (Basic Auth) | `admin` |
-| Contrasena de prueba | `PON_AQUI_LA_CONTRASENA` |
+| Contrasena de prueba | `Tienda2026-Lara47` |
 
 ## Descuentos por categoria
 
